@@ -1,4 +1,4 @@
-# ADB Contact Exporter
+# APK / ADB Contact Exporter
 
 A simple app to back up all your phone contacts to a `.vcf` file.
 
